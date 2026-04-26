@@ -1,0 +1,15 @@
+{
+  "name": "Secretaria de Igreja",
+  "short_name": "Secretaria Igreja",
+  "description": "Sistema PWA para secretaria de igreja",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#0f3b65",
+  "background_color": "#d9e7f7",
+  "icons": [
+    { "src": "pwa-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "pwa-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

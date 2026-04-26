@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0f3b65" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="favicon.svg" />
+  <title>Secretaria de Igreja</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app" class="appShell">
+    <header class="titleBar">
+      <div class="titleIcon">✝</div>
+      <div>
+        <div class="titleText">Secretaria de Igreja</div>
+        <div id="churchName" class="titleSub">Sistema Administrativo</div>
+      </div>
+      <div class="windowButtons"><span>_</span><span>□</span><span>×</span></div>
+    </header>
+
+    <nav class="menuBar">
+      <button data-go="inicio">Arquivo</button>
+      <button data-go="membros">Cadastros</button>
+      <button data-go="relatorios">Relatórios</button>
+      <button data-go="documentos">Documentos</button>
+      <button data-go="config">Sistema</button>
+      <button id="helpBtn">Ajuda</button>
+    </nav>
+
+    <main class="mainArea">
+      <aside class="sideBar winPanel">
+        <div class="treeTitle">Módulos</div>
+        <div id="navList"></div>
+      </aside>
+      <section class="contentPane winPanel">
+        <div id="toolbar" class="toolbar"></div>
+        <div id="content" class="contentBody"></div>
+      </section>
+    </main>
+
+    <footer class="statusBar">
+      <span id="statusText">Pronto</span>
+      <span>Base local</span>
+      <span id="dateText"></span>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

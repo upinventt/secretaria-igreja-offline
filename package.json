@@ -1,0 +1,29 @@
+{
+  "name": "secretaria-igreja-offline",
+  "version": "1.0.0",
+  "description": "Sistema PWA/offline para secretaria de igreja.",
+  "private": true,
+  "main": "electron/main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "dist:win": "electron-builder --win nsis portable --x64"
+  },
+  "devDependencies": {
+    "electron": "latest",
+    "electron-builder": "latest"
+  },
+  "build": {
+    "appId": "br.com.igreja.secretaria",
+    "productName": "Secretaria de Igreja",
+    "directories": { "output": "release" },
+    "files": ["app/**/*", "electron/**/*", "package.json"],
+    "win": { "target": ["nsis", "portable"] },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Secretaria de Igreja"
+    }
+  }
+}
